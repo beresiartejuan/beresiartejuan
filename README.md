@@ -4,6 +4,8 @@ Soy Juan Beresiarte, desarrollador web enfocado en TypeScript. Construyo apps co
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/beresiartejuan) [![DEV](https://img.shields.io/badge/dev.to-grey?style=for-the-badge)](https://dev.to/beresiartejuan) [![Gmail](https://img.shields.io/badge/gmail-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juanberesiarte@gmail.com)
 
+> 🚀 **Actualmente estoy buscando nuevas oportunidades laborales.** Escribime a [juanberesiarte@gmail.com](mailto:juanberesiarte@gmail.com)
+
 # 💻 Tech Stack:
 <div align="center">
  
